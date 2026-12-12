@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="460" height="350" viewBox="0 0 460 350" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="shade"><stop stop-color="#55752f" stop-opacity=".56"/><stop offset=".77" stop-color="#5d862a" stop-opacity=".32"/><stop offset="1" stop-color="#649136" stop-opacity="0"/></radialGradient>
+    <linearGradient id="plaster" x2="0" y2="1"><stop stop-color="#f4b86d"/><stop offset=".46" stop-color="#fff2b5"/><stop offset=".82" stop-color="#fff4c8"/><stop offset="1" stop-color="#f7c481"/></linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#f6af55"/><stop offset=".45" stop-color="#d37b3b"/><stop offset="1" stop-color="#ab542f"/></linearGradient>
+    <linearGradient id="tiles" x1=".25" x2=".51" y2="1"><stop stop-color="#ffb149"/><stop offset=".52" stop-color="#f76632"/><stop offset="1" stop-color="#dc3d29"/></linearGradient>
+    <linearGradient id="glass" x2=".25" y2="1"><stop stop-color="#4386a3"/><stop offset=".4" stop-color="#79cbdc"/><stop offset="1" stop-color="#b3f6eb"/></linearGradient>
+    <linearGradient id="bush" x2=".12" y2="1"><stop stop-color="#d2ed52"/><stop offset=".52" stop-color="#90ce40"/><stop offset="1" stop-color="#398439"/></linearGradient>
+    <g id="hedge" stroke="#477832" stroke-width="3.6">
+      <path fill="url(#bush)" d="M-52 0C-67-9-59-29-45-29Q-47-42-32-44C-30-63-1-69 7-52Q23-63 34-43Q51-46 51-26C71-16 61 6 43 7Q31 15 18 10Q4 16-11 11Q-28 16-36 7Q-46 8-52 0Z"/>
+      <path fill="#3d9743" stroke="none" d="M-56-18Q-55-9-39-14Q-30-1-17-9Q-3 1 6-14Q21-6 25-21Q48-16 47-34C61-17 68-1 43 5Q31 13 19 8Q7 15-11 9Q-25 14-35 5Q-52 8-56-18Z"/>
+      <path fill="#ddf367" stroke="none" d="M-43-31Q-43-42-30-41C-26-58-5-65 3-52Q-9-54-12-42Q-27-48-27-35Q-35-38-43-31Z"/>
+      <path fill="none" stroke="#73ae38" stroke-width="3" d="M-32-22q8-8 12 1m25-12q8-10 12 0m7 27q5-6 11-3"/>
+      <g fill="#eff786" stroke="none"><ellipse cx="-23" cy="-45" rx="5" ry="2.6" transform="rotate(-28 -23 -45)"/><circle cx="-14" cy="-48" r="2"/><ellipse cx="26" cy="-38" rx="4" ry="2.2"/></g>
+    </g>
+    <g id="daisy" stroke="#b36e34" stroke-width="1.35">
+      <path fill="#fff8d6" d="M-3-4C-11-6-10 3-5 3C-11 9-1 13 1 6C5 12 13 5 6 1C13-4 5-9 3-5C4-12-5-12-3-4Z"/>
+      <circle r="3.2" fill="#ffbf21"/>
+    </g>
+    <g id="cosmos" stroke="#af5133" stroke-width="1.45">
+      <path fill="#ff7970" d="M-4-4C-12-6-10 3-5 3C-11 9-1 13 1 6C5 12 13 5 6 1C13-4 5-9 3-5C4-12-5-12-4-4Z"/>
+      <circle r="3.5" fill="#ffe658"/><path fill="none" d="M-7 0l1-2m5-5h1" stroke="#ffb7a0"/>
+    </g>
+    <g id="sprig" stroke="#578330" stroke-width="2.6">
+      <path fill="#94cc38" d="M-11 1Q-22-2-25-15Q-10-15-7-7Q-12-18-6-27Q3-24 1-9Q7-23 16-24Q16-12 10-8Q19-14 25-10Q19 2 8 2"/>
+      <path fill="none" stroke="#d5f05d" d="M-18-11l8 7m16-2 5-9"/>
+    </g>
+    <g id="pane" stroke="#77412c" stroke-width="3.6">
+      <rect x="-34" y="-35" width="68" height="70" rx="9" fill="#c87636"/>
+      <rect x="-28" y="-29" width="56" height="59" rx="5" fill="#ffefb0" stroke-width="2.2"/>
+      <rect x="-23.5" y="-24.5" width="47" height="50" rx="3.5" fill="url(#glass)" stroke="#906043" stroke-width="2.2"/>
+      <path d="M-23 2L4-24H15L-23 14Zm4 22L23-18v6L-13 24Z" fill="#e6ffff" opacity=".7" stroke="none"/>
+      <path d="M0-25V26M-24-3H24" fill="none" stroke="#9b5f37" stroke-width="7"/>
+      <path d="M0-25V26M-24-3H24" fill="none" stroke="#fff2b8" stroke-width="4"/>
+      <path d="M-29-29q1-2 7-2h36" stroke="#ffd782" stroke-width="2.5" fill="none"/>
+    </g>
+  </defs>
+  <ellipse fill="url(#shade)" cx="227" cy="303" rx="227" ry="45"/>
+  <path fill="#709635" opacity=".29" d="M10 292C8 276 110 258 174 258C260 257 412 265 445 290C473 312 382 327 297 324C245 332 89 323 52 308Q16 302 10 292Z"/>
+  <use xlink:href="#hedge" transform="translate(75 251) scale(1.09 1.7)"/>
+  <use xlink:href="#hedge" transform="translate(399 282) scale(.92 1.15)"/>
+  <g stroke="#723d28" stroke-width="4.3">
+    <!-- The kitchen wall recedes to the left. -->
+    <path fill="#eaa560" d="M51 142L177 150 194 307 62 282Q53 280 53 268Z"/>
+    <path fill="#bf703f" stroke="none" d="M53 151L178 157 174 210 57 188Z"/>
+    <path fill="none" stroke="#cf8548" stroke-width="2.5" d="M62 200l111 19M62 223l111 19M62 246l111 19M62 269l111 19"/>
+    <path fill="#a95736" d="M52 148l18 3 4 134-14-3Q54 279 54 271Z"/>
+    <path fill="#ffe1a4" d="M57 260L182 279 181 308 65 286Q58 284 58 279Z"/>
+    <g transform="matrix(.95 .16 .02 .91 112 228)"><use xlink:href="#pane"/><path fill="#dd8342" d="M-36 29H36Q39 29 38 34L36 39H-35Q-39 39-39 34Z"/></g>
+    <path fill="url(#plaster)" d="M164 162L281 37Q293 35 306 54L401 153 400 285Q400 294 387 295L184 308Q171 309 170 299Z"/>
+    <path fill="#dd8e4f" stroke="none" opacity=".63" d="M167 168L283 44 399 146 398 199 375 196Q328 120 283 83Q229 124 186 206L168 211Z"/>
+    <path fill="none" stroke="#efc680" stroke-width="2" d="M188 177l196-11M190 199l192-11M189 223l194-11M188 247l194-12M189 270l202-13"/>
+    <path d="M169 280L400 267 400 289Q400 297 391 298L182 312Q170 310 170 302Z" fill="#b4714e"/>
+    <path d="M175 286L400 272M195 284l1 24m51-27v23m128-30 1 23" fill="none" stroke="#82452c" stroke-width="3"/>
+    <path d="M163 152l18-6 6 137-17 1Zm222-11 16 14-1 124-15 2Z" fill="url(#wood)"/>
+    <path d="M174 199l2 57m214-72v51" stroke="#ffb862" stroke-width="3.5" fill="none"/>
+    <path d="M180 196Q205 185 220 161L203 159Q193 175 180 178ZM387 185Q364 179 350 155L365 153Q375 167 387 168Z" fill="#cb7041" stroke-width="3.2"/>
+    <path d="M180 156L388 147 388 161 180 172Z" fill="url(#wood)"/>
+    <path d="M204 160l120-6m16-1 20-1" stroke="#ffba65" stroke-width="2.8"/>
+    <!-- Warm chimney brick and its cap. -->
+    <path fill="#dc7952" d="M88 91L85 21 129 18 133 82Z"/>
+    <path fill="#ffac6c" d="M104 83L102 24 129 21 133 82Z" stroke="none"/>
+    <path d="M88 38l14 2 26-3M88 54l15 2 26-3M102 25l1 47m13-33 1 15M94 24l1 14" fill="none" stroke="#a75937" stroke-width="2.8"/>
+    <path fill="#b26142" d="M80 10L96 6 131 7Q135 7 135 11L136 21Q136 25 131 25L99 28 83 25Q79 24 79 20Z"/>
+    <path fill="#f99157" d="M80 11L99 13 134 10 134 22 99 25 81 22Z" stroke="none"/>
+    <path fill="none" d="M83 11l16 2 30-2m-30 2v12" stroke="#934a2b" stroke-width="2.4"/>
+    <!-- Curved courses of clay shingles wrapping around a thick timber eave. -->
+    <path fill="#9f4828" d="M22 153L163 157 165 190 40 172Q25 171 22 162Z"/>
+    <path d="M38 163L147 176" stroke="#ed8541" stroke-width="5.5"/>
+    <path fill="url(#tiles)" d="M20 155C52 130 89 57 149 33Q161 27 179 26L283 25 293 44Q210 100 167 180L32 164Q19 161 20 155Z"/>
+    <g fill="none" stroke-width="3.3" stroke="#b63a24">
+      <path d="M107 59Q109 67 132 62Q142 69 160 63Q172 70 191 65Q203 71 224 66Q240 73 255 67"/>
+      <path d="M77 94Q85 100 103 95Q112 103 132 98Q142 106 163 101Q176 108 194 103Q202 111 219 107"/>
+      <path d="M51 128Q62 135 80 130Q92 140 111 134Q122 143 143 137Q153 146 176 142Q184 147 192 145"/>
+      <path d="M132 62Q142 49 158 40M160 63q14-16 29-23M191 65q11-16 30-25M224 66q14-17 28-25M104 94l25-27M132 98l27-31M163 100q10-14 25-31M194 103l28-34M80 130l21-30M111 134l20-33M143 137l19-32M176 141l16-33M59 163l19-29M92 167l17-29M126 171l16-29"/>
+    </g>
+    <g fill="none" stroke="#ffc160" stroke-width="4.5">
+      <path d="M122 53l10-7m20 9 11-9m19 8 8-7m17 9 10-8M91 87l13-14m16 14 11-12m18 16 10-11m17 14 12-13M62 120l10-13m21 16 8-12m22 19 7-13m28 12 6-9M43 152l5-7m25 12 7-12m23 15 7-11"/>
+    </g>
+    <path fill="#f45b32" d="M25 149Q36 147 41 155Q52 148 62 158Q80 151 93 162Q111 154 125 165Q146 157 158 169L149 184Q133 188 121 179Q102 182 91 176Q73 179 58 171Q41 176 34 167Q18 168 18 158Q18 152 25 149Z"/>
+    <path d="M39 156l-5 10m27-7-3 11m34-7-2 12m35-9-4 12" fill="none" stroke-width="2.6" stroke="#a53422"/>
+    <path d="M24 156h7m16 4h7m16 2h10m22 4h9m23 4h5" fill="none" stroke="#ffb642" stroke-width="3.5"/>
+    <path fill="#ed6030" d="M140 38Q142 27 155 24L270 19Q286 17 294 25L288 39 150 42Q140 42 140 38Z"/>
+    <path fill="none" stroke="#ac4026" stroke-width="2.8" d="M177 25q-9 6-7 15m38-17q-8 6-7 16m37-17q-7 7-6 16m35-17q-6 8-5 16"/>
+    <path d="M150 32l12-2m18-1h16m14 0 14-1m18-1 12-1" fill="none" stroke="#ffb74f" stroke-width="4"/>
+    <!-- Front gable and circular loft light. -->
+    <path fill="url(#wood)" d="M136 174Q161 149 194 101Q228 53 273 28Q283 22 294 29Q344 55 379 104Q414 148 430 153L422 174Q418 181 409 176Q388 168 358 130Q315 76 284 61Q241 84 213 128Q173 187 155 193Q144 196 138 189Z"/>
+    <path d="M153 182Q173 168 202 124M212 111Q240 73 277 53M306 64Q338 84 365 122M374 132Q400 164 414 165" fill="none" stroke="#ffbf68" stroke-width="3.4"/>
+    <path fill="url(#tiles)" d="M129 164Q146 153 167 124Q223 43 274 21Q284 16 295 22Q352 50 395 111Q418 140 433 143Q444 146 439 159Q437 169 426 166Q400 161 372 123Q323 60 284 44Q239 66 187 139Q157 181 137 184Q126 185 123 176Q120 168 129 164Z"/>
+    <path d="M152 144q15-1 18 14m2-40q12-3 17 14m7-45q13-1 16 15m10-42q14 1 16 15m11-37q11 1 13 17m54-20q-12 3-12 18m39 1q-15 3-15 16m43 10q-15 1-17 15m42 16q-13 0-17 14m40 13q-12-1-16 12" fill="none" stroke="#a93624" stroke-width="3"/>
+    <path d="M131 170l14-11m17-20 8-12m13-14 10-14m14-15 11-11m15-13 12-9m15-10q20-16 30-12m29 16 12 9m15 11 10 9m14 15 12 15m14 16 10 11m15 13 9 5" fill="none" stroke="#ffbb58" stroke-width="4.6"/>
+    <g transform="translate(283 111)">
+      <circle r="33" fill="#c37136"/>
+      <circle r="26.5" fill="#fff1bd" stroke-width="2.6"/>
+      <circle r="21" fill="url(#glass)" stroke-width="2.4"/>
+      <path d="M-19-3L-4-18H6L-19 7ZM-13 15L15-12 18-8-9 18Z" fill="#e5ffff" stroke="none" opacity=".82"/>
+      <path d="M-20 0H20M0-20V20" stroke="#875737" stroke-width="6.6"/>
+      <path d="M-20 0H20M0-20V20" stroke="#ffe7a1" stroke-width="3.5"/>
+      <path d="M-28-9q5-15 19-19" fill="none" stroke="#ffbc66" stroke-width="3"/>
+    </g>
+    <!-- The entryway, its brass hardware and plank steps. -->
+    <path fill="#ebaf67" stroke="none" d="M287 302L285 219C285 158 379 149 381 211L383 299Z"/>
+    <path fill="#ad592e" d="M290 300L288 219C288 158 377 154 377 215L378 295Z"/>
+    <path fill="none" stroke="#f7ac56" stroke-width="4" d="M294 265l-1-47Q294 176 332 175Q360 174 370 201"/>
+    <path fill="url(#wood)" d="M300 299L299 218C300 174 365 171 366 215L367 295Z"/>
+    <path d="M314 194l1 102m17-109 1 109m17-104 1 102" fill="none" stroke="#8e432a" stroke-width="2.5"/>
+    <path d="M318 203l1 38m0 12 1 36m-16-69 1 25m30-46 1 82m19-77v63" fill="none" stroke="#ffba60" stroke-width="2.4"/>
+    <path d="M300 238l66-4v10l-66 4Zm1 38 66-4v10l-66 4Z" fill="#cb7040" stroke-width="2.8"/>
+    <path d="M301 228h16q5 2 0 6l-16 1Zm0 39 16-1q5 3 0 6l-16 1Z" fill="#654439" stroke-width="2"/>
+    <path d="M317 214q0-15 15-15t16 14v10l-31 2Z" fill="url(#glass)" stroke-width="3.4"/>
+    <path d="M332 201v22m-14-8 28-2" stroke="#835032" stroke-width="2.6"/>
+    <circle cx="355" cy="256" r="8" fill="#86432b" stroke-width="2"/><circle cx="353" cy="253" r="6" fill="#ffca2e" stroke-width="2"/><circle cx="351.5" cy="251.5" r="2" fill="#fff7be" stroke="none"/>
+    <path d="M272 312L386 305 401 315 400 323Q399 326 394 327L267 336Q261 337 261 331V323Z" fill="#bd663a"/>
+    <path d="M272 312L386 305 401 315 262 325Z" fill="#ffc675" stroke-width="2.8"/>
+    <path d="M286 296L377 290 389 299 389 309 277 317 277 306Z" fill="#bc6437"/>
+    <path d="M286 296L377 290 389 299 277 307Z" fill="#ffd181" stroke-width="2.6"/>
+    <path fill="none" stroke="#fca955" stroke-width="2.8" d="M284 311l39-3m10-1 29-2m-89 25 27-2m28-2 59-4"/>
+    <use xlink:href="#pane" transform="translate(234 217) rotate(-3)"/>
+    <g transform="translate(234 250) rotate(-3)">
+      <path d="M-37-4H37L32 18Q31 21 27 21H-28Q-31 21-32 18Z" fill="#c06b38" stroke-width="3"/>
+      <path d="M-22 5l2 14M-3 5v15M16 4l-1 15" stroke="#8b4827" stroke-width="2.5"/>
+      <path d="M-37-2Q-47-13-34-19Q-27-28-18-17Q-7-33 3-20Q11-31 23-20Q40-25 35-11Q47-3 36 1Z" fill="url(#bush)" stroke="#447532" stroke-width="2.4"/>
+      <use xlink:href="#cosmos" transform="translate(-25 -15) scale(.97)"/><use xlink:href="#daisy" transform="translate(-8 -11) scale(.84)"/><use xlink:href="#cosmos" transform="translate(10 -18)"/><use xlink:href="#daisy" transform="translate(26 -12) scale(.88)"/>
+      <rect x="-40" y="-4" width="80" height="10" rx="4" fill="#ee9850" stroke-width="3"/>
+      <path d="M-36 0h48m9 0h8" stroke="#ffd078" stroke-width="2.4"/>
+    </g>
+  </g>
+  <use xlink:href="#hedge" transform="translate(70 291) scale(1.07 .89)"/>
+  <use xlink:href="#hedge" transform="translate(143 303) scale(.83 1.03)"/>
+  <use xlink:href="#hedge" transform="translate(407 298) scale(.76 .94)"/>
+  <use xlink:href="#sprig" transform="translate(35 304) scale(1.15)"/><use xlink:href="#sprig" transform="translate(175 318) scale(1.22)"/><use xlink:href="#sprig" transform="translate(420 314)"/>
+  <use xlink:href="#daisy" transform="translate(55 269) scale(1.1)"/><use xlink:href="#cosmos" transform="translate(84 279)"/><use xlink:href="#daisy" transform="translate(111 290) scale(.83)"/>
+  <use xlink:href="#cosmos" transform="translate(131 275) scale(1.3)"/><use xlink:href="#daisy" transform="translate(151 265)"/><use xlink:href="#cosmos" transform="translate(159 289) scale(.85)"/>
+  <use xlink:href="#daisy" transform="translate(395 277) scale(.95)"/><use xlink:href="#cosmos" transform="translate(419 268) scale(1.27)"/><use xlink:href="#daisy" transform="translate(433 287) scale(.74)"/>
+  <!-- A water pail beside the steps. -->
+  <g transform="translate(221 298) rotate(-5)" stroke="#78422b" stroke-width="3.2">
+    <ellipse cx="0" cy="24" rx="30" ry="6" stroke="none" fill="#78512b" opacity=".35"/>
+    <path d="M-23-11L-18 18C-16 27 16 27 18 18L23-11Z" fill="url(#wood)"/>
+    <path d="M-11-9l3 31M3-8v31M14-9l-3 30" stroke-width="2.1"/>
+    <path fill="#b5c8ae" d="M-22-5Q0 2 22-5L21 1Q0 9-21 1Zm3 17q19 7 38 0l-1 6q-16 8-36 0Z" stroke-width="2.2"/>
+    <ellipse cy="-11" rx="23" ry="7.4" fill="#ffce73"/>
+    <ellipse cy="-10" rx="18" ry="4" fill="#79d7ea" stroke-width="1.8"/>
+    <path d="M-22-4Q-22-34-3-34Q18-37 21-6" fill="none"/>
+    <path d="M-10-33q6-2 13-1" fill="none" stroke-width="6"/>
+    <path d="M-9-11h9" stroke="#f4ffff" stroke-width="2"/>
+  </g>
+</svg>

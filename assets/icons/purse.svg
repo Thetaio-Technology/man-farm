@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#60341e" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="silk" x2=".3" y2="1"><stop stop-color="#fff799"/><stop offset=".48" stop-color="#ffcd3a"/><stop offset="1" stop-color="#ed8118"/></linearGradient>
+    <linearGradient id="coin" x2=".1" y2="1"><stop stop-color="#fffec5"/><stop offset=".65" stop-color="#fff24b"/><stop offset="1" stop-color="#ffbc19"/></linearGradient>
+  </defs>
+  <path d="M36 28Q15 7 26 6q9-2 16 5 6-14 16-3 15-7 11 4l-9 16Z" fill="url(#silk)" stroke-width="5.2"/>
+  <path d="M42 23l-4-7m14 8 6-10" stroke="#c67b1e" stroke-width="3.5"/>
+  <path d="M33 29q-3 6-13 13C7 53 2 69 10 80q7 10 26 10 31 3 46-6 18-14 0-37-7-8-21-18Z" fill="url(#silk)" stroke-width="5.2"/>
+  <path d="M12 79q11 5 30 4 34-2 39-31 13 22-3 31-36 11-66-4Z" fill="#db6f15" stroke="none"/>
+  <path d="M29 25q17-6 34-1c7 3 5 12-2 11q-14-4-28 0-8 1-4-10Z" fill="#ef5437" stroke-width="4"/>
+  <path d="M63 32q13 6 12 16m-12-15q2 5-2 9" stroke-width="6.5"/>
+  <path d="M63 32q13 6 12 16m-12-15q2 5-2 9" stroke="#ff7e3e" stroke-width="3"/>
+  <path d="M18 57q3-8 12-13m4-16 9-1M16 65v1" stroke="#fffac1" stroke-width="4.5"/>
+  <circle cx="46" cy="61" r="19" fill="url(#coin)" stroke="#9f5614" stroke-width="3.5"/>
+  <path d="m46 48 4 8 9 1-7 7 2 9-8-5-8 5 2-9-7-7 9-1Z" fill="#f69c0b" stroke="#ad5d12" stroke-width="2.2"/>
+  <path d="M79 7q2 9 12 10-10 2-12 12-2-10-11-12Q77 16 79 7Z" fill="#fff292" stroke-width="2.9"/>
+</svg>

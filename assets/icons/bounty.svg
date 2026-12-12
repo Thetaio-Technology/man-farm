@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#633619" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="wheat" x2=".3" y2="1"><stop stop-color="#fff795"/><stop offset=".48" stop-color="#ffd22c"/><stop offset="1" stop-color="#f28c10"/></linearGradient>
+    <linearGradient id="green" x2="0" y2="1"><stop stop-color="#d9f951"/><stop offset="1" stop-color="#68b52c"/></linearGradient>
+    <g id="grain">
+      <path d="M0 0Q-20-3-20-23q0-5 5-3Q4-20 0 0Z" fill="url(#wheat)" stroke-width="4.5"/>
+      <path d="M-15-20q0 4 4 8" stroke="#fffbed" stroke-width="3.6"/>
+    </g>
+  </defs>
+  <path d="M11 84Q42 66 63 30" stroke-width="11"/>
+  <path d="M11 84Q42 66 63 30" stroke="#ffcf34" stroke-width="3.7"/>
+  <path d="M29 75Q21 38 6 40q-3 20 23 35Zm-3 3q23 24 54 4-15-14-54-4Z" fill="url(#green)" stroke-width="4.8"/>
+  <path d="M18 57l9 14m6 9 28 2" stroke="#548a22" stroke-width="3.2"/>
+  <g transform="translate(34 70) rotate(41)">
+    <use href="#grain"/>
+    <use href="#grain" transform="scale(-1 1)"/>
+    <use href="#grain" transform="translate(0 -18)"/>
+    <use href="#grain" transform="translate(0 -18) scale(-1 1)"/>
+    <use href="#grain" transform="translate(0 -36)"/>
+    <use href="#grain" transform="translate(0 -36) scale(-1 1)"/>
+    <path d="M0-51Q-15-61-3-81q3-5 6 0 12 21-3 30Z" fill="url(#wheat)" stroke-width="4.7"/>
+    <path d="M-1-74Q-4-68-3-65" stroke="#fffce4" stroke-width="3.3"/>
+  </g>
+  <path d="M15 6q1 10 10 12-9 1-10 11Q13 19 4 18 13 16 15 6Z" fill="#fff87c" stroke-width="2.8"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="leaf" x1=".2" x2=".6" y2="1"><stop stop-color="#e0f964"/><stop offset=".44" stop-color="#89d63b"/><stop offset="1" stop-color="#299d3c"/></linearGradient>
+    <linearGradient id="green" x2=".8" y2="1"><stop stop-color="#ace93e"/><stop offset=".51" stop-color="#4abd3f"/><stop offset="1" stop-color="#158844"/></linearGradient>
+    <radialGradient id="gold" cx=".3" cy=".3" r=".8"><stop stop-color="#fff67c"/><stop offset=".43" stop-color="#ffdc27"/><stop offset=".8" stop-color="#ffb014"/><stop offset="1" stop-color="#ed711c"/></radialGradient>
+    <g id="cob">
+      <path d="M-14 15 Q-23 -36 -1 -37 Q21 -39 15 14 Q13 26 -1 27 Q-12 25 -14 15Z" fill="url(#gold)" stroke="#824118" stroke-width="2.6"/>
+      <path d="M-4 -34 C-10 -24 -7 -21 -7 -18 C-10 -16 -8 -11 -8 -9 Q-10 -6 -9 1 Q-10 6 -8 12 M5 -34 Q8 -29 6 -26 Q8 -22 6 -18 Q8 -14 7 -9 Q9 -6 7 0 Q9 4 8 9" stroke="#df8513" stroke-width="1.75"/>
+      <path d="M-13 -25 Q-10 -27 -7 -26 Q0 -29 6 -26 L12 -25 M-15 -16 Q-11 -18 -8 -17 Q-1 -20 6 -18 Q11 -20 15 -17 M-15 -7 Q-12 -9 -8 -9 Q-2 -11 7 -9 Q12 -11 15 -8 M-15 2 Q-11 0 -8 1 Q-1 -1 7 0 Q11 -1 15 1 M-14 12 Q-9 10 -7 11 Q0 9 7 10" stroke="#d67c12" stroke-width="1.8"/>
+      <path d="M-2 -31 1 -32 M-3 -23 Q-1 -24 2 -23 M-4 -15 -1 -16 M-5 -6 -1 -7 M-12 -12 -12 -13 M-12 -2 -12 -4 M-3 4 0 3 M10 -14 11 -14 M10 -6 11 -6" stroke="#fffec0" stroke-width="2.9"/>
+      <path d="M2 36 Q7 37 7 32 L7 22 H-5 V33 Q-5 37 2 36Z" fill="#a9c53e" stroke="#3a5925" stroke-width="2.45"/>
+      <path d="M4 29 Q-15 30 -19 13 Q-20 2 -28 -3 Q-19 -5 -14 -2 Q9 8 4 29Z" fill="url(#green)" stroke="#325a2b" stroke-width="2.6"/>
+      <path d="M-15 5 Q-9 9 -5 19" stroke="#b5ee5d" stroke-width="2.6"/>
+      <path d="M-8 29 Q-5 10 10 1 Q20 -7 27 -6 Q20 4 19 10 Q17 28 -8 29Z" fill="url(#leaf)" stroke="#325a2b" stroke-width="2.6"/>
+      <path d="M-6 28 Q9 12 14 9" stroke="#458c30" stroke-width="2.1"/>
+      <path d="M3 12 Q9 4 17 2" stroke="#e8ff86" stroke-width="3"/>
+    </g>
+  </defs>
+  <use xlink:href="#cob" transform="translate(49 50) rotate(35) scale(1.36)"/>
+</svg>

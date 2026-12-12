@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="leaf" x1=".2" x2=".6" y2="1"><stop stop-color="#e0f964"/><stop offset=".44" stop-color="#89d63b"/><stop offset="1" stop-color="#299d3c"/></linearGradient>
+    <radialGradient id="berry" cx=".3" cy=".21" r=".83"><stop stop-color="#ff9450"/><stop offset=".32" stop-color="#ff6447"/><stop offset=".7" stop-color="#ff3523"/><stop offset="1" stop-color="#d8152e"/></radialGradient>
+    <g id="tomato">
+      <path d="M-1 -18 C-13 -24 -26 -15 -26 -1 C-26 13 -15 22 -1 22 C15 23 26 14 26 -1 C26 -14 16 -24 -1 -18Z" fill="url(#berry)" stroke="#792c1c" stroke-width="2.35"/>
+      <path d="M-17 12 Q4 26 20 8 Q17 16 8 18 Q-10 23 -17 12Z" fill="#b81229" opacity=".48"/>
+      <path d="M-19 -3 Q-19 -9 -13 -11" stroke="#fff6bf" stroke-width="4.3"/>
+      <circle cx="-18" cy="4" r="1.8" fill="#ffd9a1"/>
+      <path d="M-4 -17 Q-8 -23 -15 -20 Q-13 -15 -9 -14 Q-13 -12 -12 -9 Q-6 -8 -1 -12 Q0 -8 4 -6 Q8 -10 6 -14 Q12 -13 16 -17 Q12 -22 3 -18 L4 -25 Q0 -29 -3 -26Z" fill="url(#leaf)" stroke="#365622" stroke-width="2.1"/>
+      <path d="M-4 -16 -8 -16 M0 -20 0 -24" stroke="#d6f66a" stroke-width="1.9"/>
+    </g>
+  </defs>
+  <use xlink:href="#tomato" transform="translate(50 55) rotate(-12) scale(1.71)"/>
+</svg>

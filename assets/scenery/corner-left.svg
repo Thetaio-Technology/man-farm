@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370" height="300" viewBox="0 0 370 300" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="shrub" x1=".44" x2=".35" y2=".88"><stop stop-color="#c8e945"/><stop offset=".41" stop-color="#84c935"/><stop offset=".86" stop-color="#459b41"/><stop offset="1" stop-color="#317741"/></linearGradient>
+    <linearGradient id="gold" x1=".42" x2=".57" y2="1"><stop stop-color="#ffef79"/><stop offset=".4" stop-color="#ffce27"/><stop offset="1" stop-color="#f18d10"/></linearGradient>
+    <radialGradient id="pollen" cx=".4" cy=".32" r=".71"><stop stop-color="#cc7432"/><stop offset=".8" stop-color="#9f502a"/><stop offset="1" stop-color="#733323"/></radialGradient>
+    <linearGradient id="lime" x1=".4" x2=".52" y2="1"><stop stop-color="#dbf85b"/><stop offset=".5" stop-color="#a0d638"/><stop offset="1" stop-color="#45993a"/></linearGradient>
+    <linearGradient id="blueleaf" x1=".48" x2=".5" y2="1"><stop stop-color="#8bde4c"/><stop offset="1" stop-color="#279053"/></linearGradient>
+    <g id="blade" stroke="#427d32" stroke-width="3.7">
+      <path fill="url(#lime)" d="M2 3C-16-13-32-44-12-82C-7-90 0-93 6-87C33-61 21-20 2 3Z"/>
+      <path d="M-12-52Q-11-73 1-83Q2-68 7-62Q-3-72-12-52Z" fill="#f1fc87" stroke="none"/>
+      <path d="M2 0Q-5-33 2-63M-1-19l12-19" stroke-width="3" stroke="#5ba238" fill="none"/>
+    </g>
+    <g id="wideleaf" stroke="#35793b" stroke-width="3.6">
+      <path fill="url(#blueleaf)" d="M0 0C-13-3-39-14-36-38Q-33-51-23-56Q-22-75-9-79Q1-85 11-74Q30-70 28-47Q48-27 24-11Q16-4 0 0Z"/>
+      <path fill="none" d="M0-1Q-10-39-6-64M-6-38l20-16M-5-21l-18-15" stroke="#438d3a" stroke-width="3"/>
+      <path fill="none" d="M-17-57q-2-14 10-15m-21 41q-3-7 3-13" stroke="#c7f664" stroke-width="5"/>
+    </g>
+    <g id="petal" stroke="#a8551b" stroke-width="3.3">
+      <path fill="url(#gold)" d="M-7-15Q-25-40-7-57C-3-61 4-61 10-54Q23-37 7-16Z"/>
+      <path d="M-7-40q-1-8 5-12" stroke="#fff6aa" stroke-width="4.2" fill="none"/>
+    </g>
+    <g id="sun">
+      <use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(30)"/><use xlink:href="#petal" transform="rotate(60)"/>
+      <use xlink:href="#petal" transform="rotate(90)"/><use xlink:href="#petal" transform="rotate(120)"/><use xlink:href="#petal" transform="rotate(150)"/>
+      <use xlink:href="#petal" transform="rotate(180)"/><use xlink:href="#petal" transform="rotate(210)"/><use xlink:href="#petal" transform="rotate(240)"/>
+      <use xlink:href="#petal" transform="rotate(270)"/><use xlink:href="#petal" transform="rotate(300)"/><use xlink:href="#petal" transform="rotate(330)"/>
+      <circle r="32" fill="url(#pollen)" stroke="#793819" stroke-width="4"/>
+      <path d="M-24-5Q-18-23 1-24" stroke="#f59e3a" stroke-width="4.2" fill="none"/>
+      <g fill="#7d3b20"><ellipse cx="-11" cy="-7" rx="3" ry="3.6"/><ellipse cx="0" cy="-13" rx="3" ry="3.4"/><ellipse cx="12" cy="-7" rx="3" ry="3.6"/><ellipse cx="-1" cy="0" rx="3" ry="3.8"/><ellipse cx="-16" cy="7" rx="2.8" ry="3.2"/><ellipse cx="-6" cy="13" rx="3" ry="3.5"/><ellipse cx="8" cy="11" rx="2.8" ry="3.4"/><ellipse cx="17" cy="4" rx="2.7" ry="3"/></g>
+      <path d="M-12-11h2m8 8h2m9-8h2m-28 14h2" fill="none" stroke="#ffb246" stroke-width="2.5"/>
+    </g>
+    <g id="daisy" stroke="#987137" stroke-width="2.2">
+      <path fill="#fff8dc" d="M-6-9C-9-23 9-23 6-9C17-21 25-3 12-1C27 6 15 18 6 10C10 23-8 25-6 11C-18 21-26 5-12 0C-28-3-17-20-6-9Z"/>
+      <circle r="7" fill="#ffc020"/>
+      <path d="M-3-2l2-2" stroke="#fff380" stroke-width="3"/>
+    </g>
+    <g id="pink" stroke="#b34048" stroke-width="2.1">
+      <path d="M-5-7C-8-22 10-19 6-6C19-19 23 0 10 2C19 14 4 21 0 9C-6 21-21 9-10 2C-26-2-14-18-5-7Z" fill="#ff7773"/>
+      <circle r="5.5" fill="#ffde36"/><path d="M-12-5l2-2m9-6h2" fill="none" stroke="#ffc7a4" stroke-width="3"/>
+    </g>
+  </defs>
+  <path fill="url(#shrub)" stroke="#467c31" stroke-width="4.5" d="M-18 105Q10 85 33 116Q74 111 76 151C108 122 145 143 140 174Q169 150 192 180Q217 168 240 205C285 197 294 231 289 244Q326 238 330 272Q355 277 355 315H-20Z"/>
+  <path fill="#3a9441" d="M-12 173Q28 150 49 194Q64 178 98 205Q124 171 155 214Q194 195 217 236Q257 216 271 255Q303 250 314 283L335 310H-16Z"/>
+  <path fill="#eaf96e" d="M104 172Q127 154 120 148Q136 156 132 177Q117 166 104 172ZM177 192Q180 176 197 189Q201 181 217 192Q198 189 194 200Q187 187 177 192ZM246 218Q274 203 282 233Q274 220 265 228Q259 215 246 218Z"/>
+  <use xlink:href="#blade" transform="translate(17 157) rotate(-21) scale(1.4)"/>
+  <use xlink:href="#wideleaf" transform="translate(77 187) rotate(56) scale(1.22)"/>
+  <use xlink:href="#blade" transform="translate(139 231) rotate(15) scale(1.36)"/>
+  <use xlink:href="#blade" transform="translate(205 235) rotate(30) scale(.98)"/>
+  <g fill="none">
+    <path d="M39 267Q88 177 77 79M106 268Q138 178 180 137" stroke="#44752c" stroke-width="17"/>
+    <path d="M39 267Q88 177 77 79M106 268Q138 178 180 137" stroke="#90c439" stroke-width="10"/>
+    <path d="M60 214Q79 164 76 115M119 228q17-45 40-69" stroke="#ceec50" stroke-width="3"/>
+  </g>
+  <use xlink:href="#wideleaf" transform="translate(73 177) rotate(-49) scale(.96)"/>
+  <use xlink:href="#wideleaf" transform="translate(127 221) rotate(65) scale(.88)"/>
+  <use xlink:href="#sun" transform="translate(174 138) rotate(18) scale(.68)"/>
+  <use xlink:href="#sun" transform="translate(76 77) rotate(-12) scale(1.05)"/>
+  <use xlink:href="#blade" transform="translate(29 239) rotate(-32) scale(1.3)"/>
+  <use xlink:href="#blade" transform="translate(31 232) rotate(24) scale(.95)"/>
+  <use xlink:href="#blade" transform="translate(80 258) rotate(20) scale(1.18)"/>
+  <use xlink:href="#wideleaf" transform="translate(89 270) rotate(-26) scale(.98)"/>
+  <use xlink:href="#wideleaf" transform="translate(152 271) rotate(21) scale(.82)"/>
+  <use xlink:href="#blade" transform="translate(161 280) rotate(52) scale(1.19)"/>
+  <use xlink:href="#wideleaf" transform="translate(248 291) rotate(11) scale(.98)"/>
+  <use xlink:href="#blade" transform="translate(286 284) rotate(36) scale(.93)"/>
+  <use xlink:href="#wideleaf" transform="translate(294 312) rotate(65) scale(.89)"/>
+  <use xlink:href="#blade" transform="translate(316 316) rotate(51) scale(.62)"/>
+  <use xlink:href="#wideleaf" transform="translate(22 321) rotate(-11) scale(1.4)"/>
+  <use xlink:href="#blade" transform="translate(52 315) rotate(37) scale(1.08)"/>
+  <use xlink:href="#wideleaf" transform="translate(123 324) rotate(-18) scale(1.12)"/>
+  <use xlink:href="#blade" transform="translate(158 329) rotate(25) scale(.91)"/>
+  <use xlink:href="#wideleaf" transform="translate(215 331) rotate(-28) scale(1.15)"/>
+  <use xlink:href="#blade" transform="translate(232 323) rotate(50) scale(.92)"/>
+  <use xlink:href="#daisy" transform="translate(31 203) rotate(-14) scale(1.1)"/>
+  <use xlink:href="#pink" transform="translate(84 247) rotate(17) scale(.95)"/>
+  <use xlink:href="#pink" transform="translate(54 258) rotate(-5) scale(.68)"/>
+  <use xlink:href="#daisy" transform="translate(134 218) rotate(-8) scale(.89)"/>
+  <use xlink:href="#pink" transform="translate(183 252) rotate(13) scale(1.17)"/>
+  <use xlink:href="#daisy" transform="translate(231 212) rotate(23) scale(.8)"/>
+  <use xlink:href="#daisy" transform="translate(265 258) rotate(8) scale(1.17)"/>
+  <use xlink:href="#pink" transform="translate(313 274) rotate(13) scale(.76)"/>
+  <g fill="#f9f778"><circle cx="15" cy="229" r="3"/><circle cx="36" cy="237" r="4"/><circle cx="115" cy="240" r="3"/><circle cx="146" cy="246" r="4"/><circle cx="196" cy="219" r="3.5"/><circle cx="224" cy="250" r="3"/><circle cx="241" cy="265" r="4.1"/><circle cx="295" cy="284" r="3.5"/></g>
+</svg>

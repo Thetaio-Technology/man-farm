@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#60381f" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="bell" x2="0" y2="1"><stop stop-color="#ffbf72"/><stop offset=".42" stop-color="#ff6c49"/><stop offset="1" stop-color="#e9412a"/></linearGradient>
+    <linearGradient id="brass" x2="0" y2="1"><stop stop-color="#fff6a7"/><stop offset=".6" stop-color="#ffd249"/><stop offset="1" stop-color="#f39b2e"/></linearGradient>
+  </defs>
+  <path d="M24 75l-7 11q-1 7 7 5l10-10m38-6 7 11q1 7-7 5L62 81M48 15V8m-7 0h14" fill="#ce8232" stroke-width="5.3"/>
+  <path d="M9 33Q-2 19 11 9 27-2 36 12q2 4-2 7L15 34q-4 3-6-1ZM87 33Q98 19 85 9 69-2 60 12q-2 4 2 7l19 15q4 3 6-1Z" fill="url(#bell)" stroke-width="5"/>
+  <circle cx="48" cy="50" r="37.7" fill="url(#brass)" stroke-width="5.3"/>
+  <circle cx="48" cy="50" r="29" fill="#fffbdc" stroke="#ab5a23" stroke-width="3.5"/>
+  <path d="M48 34v16l13 7" stroke-width="6"/>
+  <circle cx="48" cy="50" r="4.6" fill="#ff8041" stroke-width="2.8"/>
+  <path d="M48 27v1m0 44v1M25 50h1m44 0h1" stroke="#af6b2e" stroke-width="3.9"/>
+  <path d="M11 20q2-6 9-8m50-1 4 1M22 33l5-5" stroke="#fffde8" stroke-width="4"/>
+</svg>

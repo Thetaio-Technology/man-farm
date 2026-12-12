@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 100" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="leaf" x1=".2" x2=".6" y2="1"><stop stop-color="#e0f964"/><stop offset=".44" stop-color="#89d63b"/><stop offset="1" stop-color="#299d3c"/></linearGradient>
+    <radialGradient id="blush" cx=".35" cy=".2" r=".84"><stop stop-color="#ffddaf"/><stop offset=".37" stop-color="#ffb798"/><stop offset=".68" stop-color="#fa8273"/><stop offset="1" stop-color="#f93d4e"/></radialGradient>
+    <g id="seed">
+      <path d="M-1.6 -1 A1.85 1.85 0 0 1 2 -1 C2 1 .4 2.8 0 2.8 Q-2 2 -1.6 -1Z" fill="#c61239" opacity=".68"/>
+      <ellipse cy="-.9" rx="1.3" ry="1.9" fill="#ffeb88"/>
+    </g>
+    <g id="fruit">
+      <path d="M1 -17 C16 -22 27 -15 24 -1 C22 11 11 26 1 28 C-8 29 -22 12 -24 -2 C-26 -17 -14 -21 1 -17Z" fill="url(#blush)" stroke="#762031" stroke-width="2.35"/>
+      <path d="M-19 -4 Q-19 -9 -14 -11" stroke="#fff4dc" stroke-width="4"/>
+      <circle cx="-12.8" cy="-6.4" r="1.3" fill="#ffd2cf"/>
+      <use xlink:href="#seed" transform="translate(-9 -2) rotate(2) scale(0.8)"/>
+      <use xlink:href="#seed" transform="translate(0 -3) rotate(-13) scale(0.87)"/>
+      <use xlink:href="#seed" transform="translate(10 -6) rotate(-22) scale(0.89)"/>
+      <use xlink:href="#seed" transform="translate(17 -1) rotate(-22) scale(0.77)"/>
+      <use xlink:href="#seed" transform="translate(-17 3) rotate(25) scale(0.75)"/>
+      <use xlink:href="#seed" transform="translate(-7 7) rotate(7) scale(0.89)"/>
+      <use xlink:href="#seed" transform="translate(4 5) rotate(-4) scale(1)"/>
+      <use xlink:href="#seed" transform="translate(13 9) rotate(-16) scale(0.93)"/>
+      <use xlink:href="#seed" transform="translate(-12 13) rotate(18) scale(0.83)"/>
+      <use xlink:href="#seed" transform="translate(-2 15) rotate(2) scale(0.9)"/>
+      <use xlink:href="#seed" transform="translate(6 17) rotate(-15) scale(0.8)"/>
+      <use xlink:href="#seed" transform="translate(0 22) rotate(-5) scale(0.67)"/>
+      <path d="M-2 -18 Q-8 -25 -18 -21 Q-16 -18 -10 -16 Q-12 -14 -13 -9 Q-7 -9 -3 -14 Q-1 -9 4 -8 Q8 -10 5 -15 Q11 -12 17 -15 Q13 -20 7 -20 Q10 -23 9 -26 Q5 -27 1 -22 L0 -28 Q-4 -30 -6 -27Z" stroke="#375322" stroke-width="2.15" fill="url(#leaf)"/>
+      <path d="M-11 -20 -8 -19 M1 -16 3 -13 M5 -19 8 -19" stroke="#dafa67" stroke-width="1.85"/>
+    </g>
+    <linearGradient id="bed" x1=".1" x2=".8" y2="1"><stop stop-color="#d2fc58"/><stop offset=".5" stop-color="#71c841"/><stop offset="1" stop-color="#108347"/></linearGradient>
+    <g id="blade">
+      <path d="M0 1 Q-18 -1 -16 -11 Q-22 -17 -17 -23 Q-18 -32 -10 -33 Q-8 -38 -3 -37 Q3 -41 9 -35 Q16 -35 16 -28 Q22 -25 18 -18 Q21 -11 15 -8 Q13 0 0 1Z" fill="url(#bed)" stroke="#2e5929" stroke-width="2.75"/>
+      <path d="M0 1 Q-1 -14 1 -30 M0 -8 10 -15 M0 -15 -10 -22 M1 -19 9 -24" stroke="#317c32" stroke-width="2.25"/>
+      <path d="M-12 -25 Q-11 -30 -7 -30 M-4 -32 -1 -33" stroke="#e1fe82" stroke-width="3.1"/>
+    </g>
+    <g id="petals">
+      <path d="M-3 -4 C-3 -15 9 -13 6 -5 C17 -8 16 5 7 4 C12 13 0 16 -1 7 C-7 15 -16 6 -7 2 C-18 -3 -9 -12 -3 -4Z" stroke="#775127" stroke-width="2.2" fill="#fffdea"/>
+      <circle r="4.5" fill="#ffbf24" stroke="#bd7622" stroke-width="1.4"/>
+      <circle cx="-1.4" cy="-1.7" r="1.7" fill="#fff9a5"/>
+    </g>
+    <g id="bedLeaves">
+      <path d="M70 94 Q65 28 52 26 M71 89 Q74 43 104 31 M68 88 Q55 53 29 41 M68 90 Q77 71 108 64" stroke="#2d5a29" stroke-width="8"/>
+      <path d="M70 94 Q65 28 52 26 M71 89 Q74 43 104 31 M68 88 Q55 53 29 41 M68 90 Q77 71 108 64" stroke="#7bd342" stroke-width="3.4"/>
+      <use xlink:href="#blade" transform="translate(74 45) rotate(6) scale(1.1)"/>
+      <use xlink:href="#blade" transform="translate(51 43) rotate(-36) scale(1.1)"/>
+      <use xlink:href="#blade" transform="translate(92 46) rotate(43) scale(1.06)"/>
+      <use xlink:href="#blade" transform="translate(43 55) rotate(-77) scale(1.03)"/>
+      <use xlink:href="#blade" transform="translate(96 60) rotate(86) scale(1.05)"/>
+      <use xlink:href="#blade" transform="translate(60 69) rotate(-121) scale(1.2)"/>
+      <use xlink:href="#blade" transform="translate(84 70) rotate(133) scale(1.1)"/>
+      <use xlink:href="#blade" transform="translate(74 73) rotate(-26) scale(1.07)"/>
+    </g>
+  </defs>
+  <ellipse cx="60" cy="91" rx="43" ry="8" fill="#512314" opacity=".31"/>
+  <use xlink:href="#bedLeaves" transform="translate(6 15) scale(.77 .74)"/>
+  <use xlink:href="#petals" transform="translate(36 52) rotate(-21) scale(.97)"/>
+  <use xlink:href="#petals" transform="translate(66 42) rotate(18) scale(1.04)"/>
+  <use xlink:href="#fruit" transform="translate(77 70) rotate(9) scale(.65)"/>
+  <use xlink:href="#petals" transform="translate(47 75) scale(.66)"/>
+</svg>

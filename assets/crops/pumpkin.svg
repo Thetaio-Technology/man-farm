@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="stem" x2=".7" y2="1"><stop stop-color="#c8eb5a"/><stop offset="1" stop-color="#69982a"/></linearGradient>
+    <radialGradient id="flank" cx=".36" cy=".23" r=".91"><stop stop-color="#ffda47"/><stop offset=".46" stop-color="#ffa22a"/><stop offset=".79" stop-color="#ff7112"/><stop offset="1" stop-color="#d74610"/></radialGradient>
+    <radialGradient id="belly" cx=".34" cy=".22" r=".89"><stop stop-color="#fff171"/><stop offset=".45" stop-color="#ffb51c"/><stop offset=".8" stop-color="#ff8114"/><stop offset="1" stop-color="#ec560d"/></radialGradient>
+    <g id="pumpkin">
+      <path d="M-1 -16 C-8 -24 -20 -22 -24 -16 C-41 -16 -42 19 -23 19 Q-18 24 -10 22 Q0 27 9 22 Q19 25 25 18 C41 16 40 -16 23 -16 Q13 -26 -1 -16Z" fill="url(#flank)" stroke="#793711" stroke-width="2.8"/>
+      <path d="M-22 -15 C-30 -9 -31 11 -22 18 M23 -15 C31 -8 31 11 24 17" stroke="#d85b0d" stroke-width="2.3"/>
+      <path d="M-2 -15 C-16 -15 -20 11 -10 22 Q0 27 9 22 C20 10 14 -15 -2 -15Z" fill="url(#belly)"/>
+      <path d="M-7 -13 Q-20 3 -10 21 M9 -13 Q20 2 9 21" stroke="#d1590b" stroke-width="2.2"/>
+      <path d="M-10 22 Q0 27 9 22" stroke="#793711" stroke-width="2.8"/>
+      <path d="M-21 -4 Q-20 -10 -15 -12 M-6 -1 Q-6 -6 -3 -8" stroke="#fff9a6" stroke-width="4.3"/>
+      <path d="M-31 -4 -30 -7 M14 -11 16 -10" stroke="#ffe479" stroke-width="2.9"/>
+      <circle cx="-22" cy="2.5" r="1.9" fill="#ffe489"/>
+      <path d="M-5 -18 Q-8 -24 -8 -29 Q-3 -33 4 -31 Q2 -24 5 -20 Q12 -20 14 -16 Q10 -13 5 -15 Q3 -11 0 -11 Q-3 -11 -6 -15 Q-10 -13 -15 -16 Q-13 -20 -5 -18Z" fill="url(#stem)" stroke="#48581f" stroke-width="2.5"/>
+      <path d="M-2 -28 Q-4 -26 -1 -20" stroke="#e6f585" stroke-width="2.3"/>
+    </g>
+  </defs>
+  <use xlink:href="#pumpkin" transform="translate(50 55) rotate(-10) scale(1.29)"/>
+</svg>

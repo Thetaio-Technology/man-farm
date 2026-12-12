@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 80" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="leaf" x1=".2" y1="0" x2=".69" y2="1"><stop stop-color="#d4f44b"/><stop offset=".5" stop-color="#86d339"/><stop offset="1" stop-color="#2da149"/></linearGradient>
+    <linearGradient id="dark" x2=".3" y2="1"><stop stop-color="#99e33f"/><stop offset="1" stop-color="#148245"/></linearGradient>
+    <g id="shoot">
+      <path d="M-4 0 Q-3 -14 -7 -25 Q-7 -29 -2 -30 Q5 -26 4 -1 Q2 3 -4 0Z" fill="#9ed840" stroke="#335b2c" stroke-width="3.1"/>
+      <path d="M-4 -19 Q-28 -13 -36 -38 C-37 -43 -32 -45 -24 -44 C-8 -44 1 -35 -4 -19Z" fill="url(#dark)" stroke="#335b2c" stroke-width="3"/>
+      <path d="M-29 -39 Q-18 -40 -12 -34" stroke="#d6fa76" stroke-width="3.8"/>
+      <path d="M-22 -33 Q-13 -29 -5 -19" stroke="#357630" stroke-width="2.4"/>
+      <path d="M0 -22 C-9 -43 6 -57 29 -58 C37 -59 38 -56 36 -48 Q29 -20 0 -22Z" fill="url(#leaf)" stroke="#345d2e" stroke-width="3.2"/>
+      <path d="M3 -37 Q6 -49 22 -52" stroke="#eeff94" stroke-width="4"/>
+      <path d="M0 -22 Q5 -33 21 -44 M8 -32 19 -34" stroke="#47862c" stroke-width="2.6"/>
+    </g>
+  </defs>
+  <ellipse cx="52" cy="72" rx="37" ry="7" fill="#512b16" opacity=".27"/>
+  <ellipse cx="52" cy="72" rx="26" ry="4" fill="#542917" opacity=".36"/>
+  <use xlink:href="#shoot" transform="translate(68 72) rotate(12) scale(.57)"/>
+  <use xlink:href="#shoot" transform="translate(46 71) rotate(-7) scale(1.02)"/>
+  <path d="M27 72 Q29 69 33 70 M48 73 51 72 M75 73 78 72" stroke="#794023" stroke-width="3.4"/>
+</svg>

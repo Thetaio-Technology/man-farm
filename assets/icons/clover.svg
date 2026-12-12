@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#523b1d" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="jade" x2=".1" y2="1"><stop stop-color="#cfff6c"/><stop offset=".48" stop-color="#75db3f"/><stop offset="1" stop-color="#1b982e"/></linearGradient>
+    <g id="leaf">
+      <path d="M48 46Q15 40 11 29 6 13 22 13 25 0 38 6 49 10 48 46Z" fill="url(#jade)" stroke-width="5"/>
+      <path d="M45 41 28 20Q27 37 45 41Z" fill="#40b638" stroke="none"/>
+      <path d="M45 43 28 21" stroke="#44932a" stroke-width="2.7"/>
+      <path d="M17 23q0-5 6-5m6-6 2-1" stroke="#efffb4" stroke-width="3.8"/>
+    </g>
+  </defs>
+  <path d="M48 42q-11 34 8 48 8 5 11-4 1-4-4-6-15-10-11-36Z" fill="#81cf37" stroke-width="4.5"/>
+  <g transform="scale(1 .94)">
+    <use href="#leaf"/>
+    <use href="#leaf" transform="rotate(90 48 46)"/>
+    <use href="#leaf" transform="rotate(180 48 46)"/>
+    <use href="#leaf" transform="rotate(270 48 46)"/>
+  </g>
+  <path d="M48 32q2 9 12 11-10 2-12 12-2-10-12-12Q46 41 48 32Z" fill="#ffeb52" stroke-width="3.2"/>
+  <path d="M82 4q1 9 10 10-9 1-10 10-1-9-10-10Q81 13 82 4Z" fill="#ffffac" stroke-width="2.6"/>
+</svg>

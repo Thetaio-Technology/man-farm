@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" fill="none" stroke="#5d361d" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="cane" x2=".25" y2="1"><stop stop-color="#fff0a4"/><stop offset=".42" stop-color="#ffc04f"/><stop offset="1" stop-color="#c06a25"/></linearGradient>
+    <linearGradient id="tomato" x2="0" y2="1"><stop stop-color="#ff8a54"/><stop offset=".46" stop-color="#ff4b3f"/><stop offset="1" stop-color="#c61f1b"/></linearGradient>
+    <linearGradient id="lettuce" x2=".45" y2="1"><stop stop-color="#dbfd59"/><stop offset="1" stop-color="#43ae22"/></linearGradient>
+    <path id="handle" d="M17 57C15-8 80-8 79 57"/>
+  </defs>
+  <use href="#handle" stroke-width="14"/>
+  <use href="#handle" stroke="#efae4b" stroke-width="6"/>
+  <path d="M32 15q7-5 15-5m-23 17 2-4" stroke="#fff0ae" stroke-width="3"/>
+  <g stroke-width="4">
+    <path d="M37 56Q22 37 35 29q2-10 11-8 6-13 15-2 8-5 13 4 11-1 11 9 10 3 3 14L71 63Z" fill="url(#lettuce)"/>
+    <path d="M54 50Q54 39 49 31m11 16q6-6 11-18m-8 16 13-5" stroke="#4c8122" stroke-width="3.2"/>
+    <path d="M27 41Q11 39 8 31q-2-6 7-5Q4 14 13 10q6-3 10 9 2-13 9-9 10 8-5 31Z" fill="url(#lettuce)"/>
+    <path d="M20 36Q37 23 45 43l7 23-14 6-21-15Q7 44 20 36Z" fill="#ff8b22"/>
+    <path d="M37 39l-7 5m-10 7 4-3" stroke="#ba4814" stroke-width="2.7"/>
+    <path d="M43 52q3-15 19-12c15-6 26 6 20 19q-7 15-27 10-14-4-12-17Z" fill="url(#tomato)"/>
+    <path d="M50 39l9-1q-4-10 3-9 5-1 3 9l11-2-6 6 3 5-10-2-8 5 1-6Z" fill="#80c42d" stroke-width="2.8"/>
+  </g>
+  <path d="M20 44l4-4m26 13 2-3m-12-19 3-3" stroke="#fff5ba" stroke-width="3.3"/>
+  <path d="M10 57q4 29 14 31 24 6 48 0 10-2 14-31Z" fill="url(#cane)" stroke-width="5"/>
+  <path d="M14 63q30 10 68 0M17 73q34 8 62 0M20 81q28 8 56 0m-53-16 5 22m7-21 3 21m11-20v22m12-23-2 22m15-23-5 22" stroke="#a35623" stroke-width="3.1"/>
+  <path d="M22 68l7 2m15 1h9m13 0 6-1M32 79l5 1m20 0 5-1" stroke="#ffe69a" stroke-width="3.6"/>
+  <path d="M12 51q35 7 72 0c9-2 10 10 2 12q-38 8-76 0c-8-2-7-14 2-12Z" fill="#ffc153" stroke-width="4.8"/>
+  <path d="M22 54l-4 9m19-7-4 9m19-9-4 10m19-11-4 10m19-12-4 10" stroke="#b56824" stroke-width="3.2"/>
+  <path d="M11 55l4 1m10 1 6 1m11 1h4m10 0h4m11-2 5-1" stroke="#fff0a8" stroke-width="3.2"/>
+</svg>

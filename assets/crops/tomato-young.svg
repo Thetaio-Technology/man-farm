@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 100" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="leaf" x1=".2" x2=".6" y2="1"><stop stop-color="#e0f964"/><stop offset=".44" stop-color="#89d63b"/><stop offset="1" stop-color="#299d3c"/></linearGradient>
+    <radialGradient id="berry" cx=".3" cy=".21" r=".83"><stop stop-color="#fff782"/><stop offset=".32" stop-color="#ffe955"/><stop offset=".7" stop-color="#ffb429"/><stop offset="1" stop-color="#f07c1c"/></radialGradient>
+    <g id="tomato">
+      <path d="M-1 -18 C-13 -24 -26 -15 -26 -1 C-26 13 -15 22 -1 22 C15 23 26 14 26 -1 C26 -14 16 -24 -1 -18Z" fill="url(#berry)" stroke="#77501c" stroke-width="2.35"/>
+      <path d="M-17 12 Q4 26 20 8 Q17 16 8 18 Q-10 23 -17 12Z" fill="#ce5216" opacity=".48"/>
+      <path d="M-19 -3 Q-19 -9 -13 -11" stroke="#fff6bf" stroke-width="4.3"/>
+      <circle cx="-18" cy="4" r="1.8" fill="#ffd9a1"/>
+      <path d="M-4 -17 Q-8 -23 -15 -20 Q-13 -15 -9 -14 Q-13 -12 -12 -9 Q-6 -8 -1 -12 Q0 -8 4 -6 Q8 -10 6 -14 Q12 -13 16 -17 Q12 -22 3 -18 L4 -25 Q0 -29 -3 -26Z" fill="url(#leaf)" stroke="#365622" stroke-width="2.1"/>
+      <path d="M-4 -16 -8 -16 M0 -20 0 -24" stroke="#d6f66a" stroke-width="1.9"/>
+    </g>
+    <linearGradient id="bush" x1=".3" x2=".52" y2="1"><stop stop-color="#bcec43"/><stop offset=".49" stop-color="#59c73f"/><stop offset="1" stop-color="#108448"/></linearGradient>
+    <g id="frond">
+      <path d="M0 1 C-6 -2 -19 -5 -17 -15 L-13 -14 Q-18 -21 -15 -27 L-10 -25 Q-8 -37 0 -40 Q10 -35 10 -26 L15 -27 Q18 -20 13 -14 L17 -15 Q16 -3 0 1Z" stroke="#2f5726" stroke-width="2.9" fill="url(#bush)"/>
+      <path d="M-1 -29 Q2 -18 0 0 M0 -9 -8 -16 M1 -18 6 -23" stroke="#328032" stroke-width="2.4"/>
+      <path d="M-5 -27 Q-4 -32 0 -34 M-11 -21 -10 -19" stroke="#dbf577" stroke-width="3"/>
+    </g>
+    <g id="bloom">
+      <path d="M-3 -3 C-2 -13 6 -11 5 -4 C14 -6 12 4 6 3 C9 11 1 12 0 6 C-5 13 -12 6 -6 2 C-15 -1 -9 -8 -3 -3Z" fill="#fff58e" stroke="#975123" stroke-width="2.3"/>
+      <circle r="3.6" fill="#ffae1b"/>
+    </g>
+    <g id="vine">
+      <path d="M63 97 Q71 66 62 24 M66 68 Q43 60 28 46 M65 55 Q81 35 102 37 M67 78 Q88 60 112 68" stroke="#345323" stroke-width="10.2"/>
+      <path d="M63 97 Q71 66 62 24 M66 68 Q43 60 28 46 M65 55 Q81 35 102 37 M67 78 Q88 60 112 68" stroke="#76bf33" stroke-width="5.2"/>
+      <use xlink:href="#frond" transform="translate(48 47) rotate(-57) scale(1.07 .91)"/>
+      <use xlink:href="#frond" transform="translate(67 36) rotate(-31) scale(.85)"/>
+      <use xlink:href="#frond" transform="translate(68 40) rotate(33) scale(.98)"/>
+      <use xlink:href="#frond" transform="translate(96 45) rotate(52) scale(.86)"/>
+      <use xlink:href="#frond" transform="translate(46 70) rotate(-79) scale(1.07 1.03)"/>
+      <use xlink:href="#frond" transform="translate(45 75) rotate(-125) scale(.91)"/>
+      <use xlink:href="#frond" transform="translate(93 66) rotate(75) scale(1.12 1.06)"/>
+      <use xlink:href="#frond" transform="translate(69 71) rotate(-17) scale(.8 1.1)"/>
+    </g>
+  </defs>
+  <ellipse cx="60" cy="91" rx="41" ry="7" fill="#4f2510" opacity=".32"/>
+  <use xlink:href="#vine" transform="translate(8 18) scale(.77 .76)"/>
+  <use xlink:href="#bloom" transform="translate(86 49) scale(.95)"/>
+  <use xlink:href="#bloom" transform="translate(63 34) rotate(25) scale(.72)"/>
+  <use xlink:href="#tomato" transform="translate(36 64) rotate(-12) scale(.68)"/>
+  <use xlink:href="#frond" transform="translate(65 85) rotate(65) scale(.84)"/>
+</svg>

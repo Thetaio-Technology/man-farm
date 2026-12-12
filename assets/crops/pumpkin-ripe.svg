@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 140 112" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="stem" x2=".7" y2="1"><stop stop-color="#c8eb5a"/><stop offset="1" stop-color="#69982a"/></linearGradient>
+    <radialGradient id="flank" cx=".36" cy=".23" r=".91"><stop stop-color="#ffda47"/><stop offset=".46" stop-color="#ffa22a"/><stop offset=".79" stop-color="#ff7112"/><stop offset="1" stop-color="#d74610"/></radialGradient>
+    <radialGradient id="belly" cx=".34" cy=".22" r=".89"><stop stop-color="#fff171"/><stop offset=".45" stop-color="#ffb51c"/><stop offset=".8" stop-color="#ff8114"/><stop offset="1" stop-color="#ec560d"/></radialGradient>
+    <g id="pumpkin">
+      <path d="M-1 -16 C-8 -24 -20 -22 -24 -16 C-41 -16 -42 19 -23 19 Q-18 24 -10 22 Q0 27 9 22 Q19 25 25 18 C41 16 40 -16 23 -16 Q13 -26 -1 -16Z" fill="url(#flank)" stroke="#793711" stroke-width="2.8"/>
+      <path d="M-22 -15 C-30 -9 -31 11 -22 18 M23 -15 C31 -8 31 11 24 17" stroke="#d85b0d" stroke-width="2.3"/>
+      <path d="M-2 -15 C-16 -15 -20 11 -10 22 Q0 27 9 22 C20 10 14 -15 -2 -15Z" fill="url(#belly)"/>
+      <path d="M-7 -13 Q-20 3 -10 21 M9 -13 Q20 2 9 21" stroke="#d1590b" stroke-width="2.2"/>
+      <path d="M-10 22 Q0 27 9 22" stroke="#793711" stroke-width="2.8"/>
+      <path d="M-21 -4 Q-20 -10 -15 -12 M-6 -1 Q-6 -6 -3 -8" stroke="#fff9a6" stroke-width="4.3"/>
+      <path d="M-31 -4 -30 -7 M14 -11 16 -10" stroke="#ffe479" stroke-width="2.9"/>
+      <circle cx="-22" cy="2.5" r="1.9" fill="#ffe489"/>
+      <path d="M-5 -18 Q-8 -24 -8 -29 Q-3 -33 4 -31 Q2 -24 5 -20 Q12 -20 14 -16 Q10 -13 5 -15 Q3 -11 0 -11 Q-3 -11 -6 -15 Q-10 -13 -15 -16 Q-13 -20 -5 -18Z" fill="url(#stem)" stroke="#48581f" stroke-width="2.5"/>
+      <path d="M-2 -28 Q-4 -26 -1 -20" stroke="#e6f585" stroke-width="2.3"/>
+    </g>
+    <linearGradient id="leaf" x1=".2" x2=".6" y2="1"><stop stop-color="#e0f964"/><stop offset=".44" stop-color="#89d63b"/><stop offset="1" stop-color="#299d3c"/></linearGradient>
+    <linearGradient id="green" x2=".8" y2="1"><stop stop-color="#ace93e"/><stop offset=".51" stop-color="#4abd3f"/><stop offset="1" stop-color="#158844"/></linearGradient>
+    <g id="blade">
+      <path d="M0 0 Q-6 -5 -17 -3 Q-14 -10 -22 -18 Q-19 -23 -13 -23 Q-11 -28 -15 -33 Q-8 -34 0 -41 Q8 -33 16 -34 Q12 -26 16 -23 L23 -19 Q15 -11 17 -4 Q7 -6 0 0Z" fill="url(#green)" stroke="#305d2b" stroke-width="2.8"/>
+      <path d="M0 -2 0 -30 M0 -12 -12 -19 M0 -8 11 -17 M0 -22 -7 -27" stroke="#96d956" stroke-width="2.4"/>
+      <path d="M-8 -30 -2 -34 M5 -31 9 -29" stroke="#d7f97c" stroke-width="3"/>
+    </g>
+    <g id="flower">
+      <path d="M-3 -5 -1 -13 Q6 -12 5 -4 L13 -7 Q17 0 7 3 L12 9 Q7 15 0 8 Q-7 15 -11 9 L-7 3 Q-16 -1 -12 -7Z" fill="#ffdf48" stroke="#935122" stroke-width="2.4"/>
+      <path d="M0 4 -4 0 1 -4 5 0Z" fill="#fb7410" stroke="#fb7410" stroke-width="2"/>
+    </g>
+    <g id="vines">
+      <path d="M15 85 Q23 50 52 55 Q109 68 118 34 Q125 17 111 17 C101 17 102 31 111 26 M43 68 Q1 48 17 31 Q25 24 31 32 Q33 39 25 38" stroke="#305722" stroke-width="6.8"/>
+      <path d="M15 85 Q23 50 52 55 Q109 68 118 34 Q125 17 111 17 C101 17 102 31 111 26 M43 68 Q1 48 17 31 Q25 24 31 32 Q33 39 25 38" stroke="#a8df43" stroke-width="2.7"/>
+      <use xlink:href="#blade" transform="translate(64 53) rotate(-31) scale(1.18)"/>
+      <use xlink:href="#blade" transform="translate(80 49) rotate(19) scale(1.05)"/>
+      <use xlink:href="#blade" transform="translate(50 67) rotate(-68) scale(1.14)"/>
+      <use xlink:href="#blade" transform="translate(90 61) rotate(67) scale(1.15)"/>
+      <use xlink:href="#blade" transform="translate(67 71) rotate(-10) scale(1.14)"/>
+    </g>
+  </defs>
+  <ellipse cx="70" cy="97" rx="61" ry="13" fill="#512314" opacity=".32"/>
+  <ellipse cx="69" cy="99" rx="46" ry="10" fill="#461b0c" opacity=".23"/>
+  <use xlink:href="#vines"/>
+  <use xlink:href="#pumpkin" transform="translate(104 68) rotate(13) scale(.87)"/>
+  <use xlink:href="#blade" transform="translate(81 90) rotate(87) scale(.76)"/>
+  <use xlink:href="#pumpkin" transform="translate(53 73) rotate(-6) scale(1.29)"/>
+  <use xlink:href="#flower" transform="translate(106 90) rotate(16) scale(.85)"/>
+  <use xlink:href="#flower" transform="translate(35 32) rotate(-17) scale(.78)"/>
+</svg>
